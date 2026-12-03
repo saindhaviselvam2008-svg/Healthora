@@ -1,0 +1,12 @@
+streamlit>=1.56
+pandas
+numpy
+joblib
+# IMPORTANT: use the same scikit-learn version that trained models/diabetes_model.pkl
+# (check with: python -c "import sklearn; print(sklearn.__version__)")
+scikit-learn
+shap
+matplotlib
+pdfplumber
+pytesseract
+pillow
